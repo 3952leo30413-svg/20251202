@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>楊沁憲 — 個人履歷</title>
+  <style>
+    :root{
+      --bg:#f5f7fb; --card:#ffffff; --muted:#6b7280; --accent:#0b78d1; --accent-2:#0b5fa8;
+      --radius:14px; --pad:18px;
+      --shadow: 0 6px 18px rgba(15,23,42,0.08);
+    }
+    *{box-sizing:border-box}
+    body{font-family: 'Noto Sans TC', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg); margin:0; color:#0f1724; -webkit-font-smoothing:antialiased}
+    .wrap{max-width:980px;margin:28px auto;padding:24px}
+    .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+
+    header{display:flex;gap:18px;align-items:center;padding:20px}
+    .avatar{width:112px;height:112px;border-radius:16px;flex:0 0 112px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff}
+    .avatar svg{width:68px;height:68px}
+    .heading{flex:1}
+    h1{margin:0;font-size:22px}
+    p.role{margin:6px 0 0;color:var(--muted)}
+    .meta{display:flex;gap:12px;margin-top:12px;flex-wrap:wrap}
+    .badge{background:#eef6ff;color:var(--accent);padding:6px 10px;border-radius:999px;font-size:13px}
+
+    main{display:grid;grid-template-columns:1fr 320px;gap:20px;padding:20px 24px 28px}
+    section{background:transparent}
+    .box{background:linear-gradient(180deg, rgba(255,255,255,0.95), rgba(250,250,250,0.95));padding:16px;border-radius:12px;margin-bottom:14px}
+    h2{font-size:16px;margin:0 0 10px}
+    ul{margin:0;padding:0;list-style:none}
+    li{margin-bottom:10px}
+    .muted{color:var(--muted);font-size:14px}
+
+    /* right column */
+    .col-right .box{position:relative}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{background:#f1f5f9;padding:8px 10px;border-radius:999px;font-size:13px;color:#123}
+
+    footer{display:flex;justify-content:flex-end;gap:10px;padding:12px 20px 20px}
+    button{border:0;background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;cursor:pointer}
+    button.secondary{background:#111827;color:#fff;opacity:0.95}
+    .small{font-size:13px;padding:8px 10px;border-radius:8px}
+
+    /* responsive */
+    @media (max-width:880px){main{grid-template-columns:1fr;}
+      .avatar{width:88px;height:88px;flex:0 0 88px}
+    }
+
+    /* print */
+    @media print{body{background:#fff} .wrap{box-shadow:none} button, .no-print{display:none}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <header>
+        <div class="avatar" aria-hidden="true">
+          <!-- simple SVG avatar -->
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="20" height="20" rx="6" fill="white" opacity="0.06"/>
+            <path d="M12 12a3 3 0 100-6 3 3 0 000 6z" fill="white"/>
+            <path d="M4 20a8 8 0 0116 0H4z" fill="white" opacity="0.9"/>
+          </svg>
+        </div>
+        <div class="heading">
+          <h1>楊沁憲</h1>
+          <p class="role">亞大經管系學生 · 畢業於 新民高中</p>
+          <div class="meta">
+            <span class="badge">熱心助人</span>
+            <span class="badge">主動積極</span>
+            <span class="badge">待人寬厚</span>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section>
+          <div class="box">
+            <h2>個人簡介</h2>
+            <p class="muted">我是亞大經管系的學生，畢業於新民高中。興趣包括騎單車、志工服務與打羽球。個性熱心助人、主動積極，擅長在團隊中協調並帶動氣氛，樂於承擔責任與學習新事物。</p>
+          </div>
+
+          <div class="box">
+            <h2>學歷</h2>
+            <ul>
+              <li><strong>亞洲大學（在學）</strong> — 經營管理系</li>
+              <li><strong>新民高中</strong> — 高中畢業</li>
+            </ul>
+          </div>
+
+          <div class="box">
+            <h2>經歷與專案</h2>
+            <ul>
+              <li><strong>志工服務</strong>：參與校內外志工活動，負責協調與現場支援，累積團隊合作與溝通經驗。</li>
+              <li><strong>社團/課外活動</strong>：積極參與學校活動與體育賽事，擔任活動協助者或隊員。</li>
+            </ul>
+          </div>
+
+          <div class="box">
+            <h2>自我評估</h2>
+            <ul>
+              <li>團隊合作：擅長溝通與協調，能在團隊中穩定扮演橋樑角色。</li>
+              <li>學習力：對新知有好奇心，能在短時間內掌握核心重點。</li>
+              <li>問題解決：遇到問題會主動搜尋資源並提出可行方案。</li>
+            </ul>
+          </div>
+
+          <div class="box">
+            <h2>作品 / 展示（範例）</h2>
+            <p class="muted">如需展示學校報告、志工記錄或活動照片，可於面試或聯絡時提供電子檔。</p>
+          </div>
+        </section>
+
+        <aside class="col-right">
+          <div class="box">
+            <h2>技能與證書</h2>
+            <div class="skills">
+              <span class="chip">團隊協作</span>
+              <span class="chip">活動協調</span>
+              <span class="chip">基礎統計與報表</span>
+              <span class="chip">簡報與溝通</span>
+            </div>
+          </div>
+
+          <div class="box">
+            <h2>興趣與嗜好</h2>
+            <ul>
+              <li>騎單車 — 喜歡長途與郊區騎行，維持體能與思考時間。</li>
+              <li>志工服務 — 熱衷社會參與與助人工作。</li>
+              <li>羽球 — 定期練習與比賽，重視團隊精神與競技。</li>
+            </ul>
+          </div>
+
+          <div class="box">
+            <h2>語言</h2>
+            <ul>
+              <li>中文（母語）</li>
+              <li>英文（基礎閱讀與溝通）</li>
+            </ul>
+          </div>
+
+          <div class="box">
+            <h2>其他注意事項</h2>
+            <p class="muted">為保障個人隱私，履歷中不出現身分證字號、電話或住址。面試或進一步聯絡時，可另行提供聯絡方式。</p>
+          </div>
+        </aside>
+      </main>
+
+      <footer>
+        <button class="small" id="togglePrint">列印友好版</button>
+        <button class="small" id="toggleTheme">切換深色模式</button>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    // Toggle dark mode for preview
+    const btnTheme = document.getElementById('toggleTheme');
+    btnTheme.addEventListener('click', ()=>{
+      document.documentElement.style.setProperty('--bg', getComputedStyle(document.documentElement).getPropertyValue('--bg').trim() === '#0b1220' ? '#f5f7fb' : '#0b1220');
+      document.documentElement.style.setProperty('--card', getComputedStyle(document.documentElement).getPropertyValue('--card').trim() === '#0b2433' ? '#ffffff' : '#0b2433');
+      document.documentElement.style.setProperty('--accent', getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() === '#9bd' ? '#0b78d1' : '#9bd');
+      // quick invert text color
+      document.body.style.color = document.body.style.color === '#fff' ? '#0f1724' : '#fff';
+    });
+
+    // Print-enhanced version
+    document.getElementById('togglePrint').addEventListener('click', ()=>{
+      window.print();
+    });
+  </script>
+</body>
+</html>
